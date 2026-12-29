@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED War help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED War help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED War by ear</a></li>
+</ul>
+</nav>
+<p>The card game War for blind and sighted players. You can play it entirely by ear: each card is a beep, and higher cards beep higher. Sighted players see a dark table with cards of light. Both play the same game by the same rules.</p>
+<p>No handheld of about 1980 with War was found. So this is a new game, made in the style of the old ones.</p>
+<p>Play starts the classic game. For more kinds of game, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-war/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>Each player gets the same number of cards, face down. Nobody chooses anything: the cards decide.</p>
+<p>Press Enter for a battle. All players turn up their top card, and the highest rank takes all of them. Aces are the highest.</p>
+<p>If the highest cards are equal, there is war. Press Enter again: those players lay one card face down and one face up, and the higher new card takes everything. It can come to war again.</p>
+<p>A player who has too few cards for a war lays all of them, and the last one counts. A player with none left loses the war.</p>
+<p>The cards you win go under your pile. Who has all cards wins. If the same cards come back in the same order, the game would never end, so it is a draw.</p>
+<p>A plays by itself until you press A or Enter. J plays ten battles at once and tells what happened. T tells the table, and S how many cards everybody has.</p>
+<p>You hear each card as a beep, yours first. The higher the card, the higher the beep.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Enter or Space</th><td>The next battle, or go on with a war</td></tr>
+<tr><th scope="row">A</th><td>Play by itself, on or off</td></tr>
+<tr><th scope="row">J</th><td>Ten battles at once</td></tr>
+<tr><th scope="row">T</th><td>The cards on the table</td></tr>
+<tr><th scope="row">S</th><td>Who has how many cards</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is classic or extended.</p>
+<h3 id="the-classic-game">The classic game</h3>
+<ul><li><strong>War:</strong> with 52 cards against the computer, until somebody has all cards</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How fast the game goes when it plays by itself. The result is the same at any speed.</li>
+<li><strong>Practice:</strong> Which card is higher?.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>War by your rules:</strong> with up to four players and the options below</li>
+<li><strong>War of Wits:</strong> with real choices: bid your cards for prizes</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well the computer bids in War of Wits.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How fast the game goes when it plays by itself. The result is the same at any speed.</li>
+<li><strong>Players:</strong> 2; 3; 4. At first 2. For War by your rules.</li>
+<li><strong>Cards face down in a war:</strong> 1; 2; 3. At first 1. The classic game has one.</li>
+<li><strong>Cards in the deck:</strong> 52; 32. At first 52. 32 cards start at the seven.</li>
+<li><strong>Battles at most:</strong> no limit; 50; 100. At first 100. After the last one, most cards win.</li>
+<li><strong>Practice:</strong> Which card is higher?.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h3 id="war-of-wits">War of Wits</h3>
+<p>This is war with thinking. You and the computer each have thirteen cards, from ace to king. Here an ace is only 1.</p>
+<p>A prize is turned up, worth 1 for an ace to 13 for a king. Go to a card with Left and Right Arrow, and press Enter to bid it. The computer bids at the same time and does not know your card.</p>
+<p>The higher card wins the prize. After equal cards the prize stays, and the next battle is for both. Each card can be bid only once.</p>
+<p>After 13 battles, most points win. H reads your cards, O the computer's cards, P the prize and what is still to come.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Bid this card</td></tr>
+<tr><th scope="row">P</th><td>The prize</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">O</th><td>The computer's cards</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr></tbody></table>
+<h3 id="which-card-is-higher">Which card is higher?</h3>
+<p>You hear two cards as beeps. The higher the card, the higher the beep. Press 1 if the first card is higher, and 2 if the second is. The cards come nearer to each other in each round.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">1 or 2</th><td>The first or the second card is higher</td></tr>
+<tr><th scope="row">Q</th><td>Hear the cards again</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options.</p>
+<ul><li><strong>Which card is higher?:</strong> ten pairs of beeps for your ear</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED War</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED War by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play and press Enter for a battle. You hear two beeps, your card first and then the other one. The higher beep is the higher card. Then the cards are told.</li>
+<li>When it is war, you hear drums. Press Enter again for the next cards.</li>
+<li>Press A, and the game plays by itself until you press A again. Press J for ten battles at once.</li>
+<li>S tells how many cards everybody has, and T what lies on the table.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">A card is turned up</th><td>A beep, higher for a higher card</td></tr>
+<tr><th scope="row">War</th><td>Three drums and two trumpet notes, higher in each war after a war</td></tr>
+<tr><th scope="row">A card face down</th><td>A soft flick</td></tr>
+<tr><th scope="row">You take the cards</th><td>Two rising beeps</td></tr>
+<tr><th scope="row">You lose the cards</th><td>Two falling beeps</td></tr>
+<tr><th scope="row">You win or lose a war</th><td>Four rising or falling bells</td></tr>
+<tr><th scope="row">You win the game</th><td>Six rising notes</td></tr>
+<tr><th scope="row">You lose the game</th><td>Four falling notes</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-war/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
