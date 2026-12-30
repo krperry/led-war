@@ -150,6 +150,64 @@ Practice is in Options.
 
 - **Which card is higher?:** ten pairs of beeps for your ear
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### War
+
+| Control | What it does |
+| --- | --- |
+| A | The next battle, or go on with a war. |
+| X | The cards on the table. |
+| Y | Ten battles at once. |
+| Left bumper | Play by itself, on or off. |
+| Right bumper | Who has how many cards. |
+
+### War of Wits
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through your cards. |
+| A | Bid this card. |
+| B | The computer's cards. |
+| X | Your cards. |
+| Y | The prize. |
+| Right bumper | Score. |
+
+### Which card is higher?
+
+| Control | What it does |
+| --- | --- |
+| B | The second card is higher. |
+| X | The first card is higher. |
+| Y | Hear the cards again. |
+| Right stick, left and right | Choose a character. Press the stick to type it. The first or the second card is higher. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED War`.
@@ -210,6 +268,8 @@ on Linux and macOS, but that has not been tried.
 
 - `game.py`: the rules of War and of War of Wits
 - `tables.py`: keys, words and sounds, and the drill
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `cards.py`: cards: the deck, their names and how they look
 - `tablesounds.py`: sounds that several games share
